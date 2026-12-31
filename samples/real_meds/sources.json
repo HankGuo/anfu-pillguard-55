@@ -1,0 +1,69 @@
+{
+  "downloaded_at": "2027-01-01",
+  "note": "Real medicine box photographs from Wikimedia Commons",
+  "items": [
+    {
+      "filename": "amlodipine_norvasc.jpg",
+      "drug_zh": "氨氯地平片",
+      "drug_en": "Amlodipine (Norvasc)",
+      "role": "prescribed_morning",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Norvasc_Amlodipine.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Norvasc_Amlodipine.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "filename": "amlodipine_5mg_box.jpg",
+      "drug_zh": "氨氯地平片 5mg",
+      "drug_en": "Amlodipine 5mg (Agen-5)",
+      "role": "prescribed_morning_alt",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Agen-5.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Agen-5.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "filename": "metformin_500mg_box.jpg",
+      "drug_zh": "二甲双胍缓释片 0.5g",
+      "drug_en": "Metformin 500mg (Glucophage)",
+      "role": "prescribed_meal",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Glucophage_500mg_tbl.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Glucophage_500mg_tbl.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "filename": "aspirin_box.jpg",
+      "drug_zh": "阿司匹林肠溶片 100mg",
+      "drug_en": "Aspirin (Acylpyrin)",
+      "role": "prescribed_evening",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Acylpyrin.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Acylpyrin.jpg",
+      "license": "Public domain"
+    },
+    {
+      "filename": "atorvastatin_box.jpg",
+      "drug_zh": "阿托伐他汀钙片 20mg",
+      "drug_en": "Atorvastatin (Atoris)",
+      "role": "prescribed_bedtime",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Atoris.JPG",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Atoris.JPG",
+      "license": "Public domain"
+    },
+    {
+      "filename": "ibuprofen_otc_box.jpg",
+      "drug_zh": "布洛芬缓释胶囊/片 (OTC)",
+      "drug_en": "Ibuprofen (Burana 600)",
+      "role": "otc_conflict_nsaid",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Burana600.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Burana600.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "filename": "paracetamol_otc_box.jpg",
+      "drug_zh": "对乙酰氨基酚/复方感冒药 (OTC)",
+      "drug_en": "Acetaminophen / Paracetamol",
+      "role": "otc_duplicate_ingredient",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Acetaminophen.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Acetaminophen.jpg",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+
+# Secrets & local config
+.env
+.env.local
+.env.*.local
+
+# Runtime databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
+
+# Large local media / build artifacts
+*.mp4
+*.mov
+*.mkv
+node_modules/
+dist/
+build/
+.DS_Store
